@@ -4,6 +4,8 @@
 
 <p align="center"><strong>English</strong> · <a href="./README.zh-CN.md">中文</a></p>
 
+> **One-click install for Claude Code, Cursor, Codex and other agents:** the English skill version, [Session Retro](https://www.agensi.io/skills/session-retro-find-wasted-ai-tokens), is free on Agensi.
+
 Three hours with an AI coding assistant and no idea where the time went. Say "retro" and get an answer backed by the session log, not by vibes.
 
 ```bash

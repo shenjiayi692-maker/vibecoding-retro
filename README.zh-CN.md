@@ -4,6 +4,8 @@
 
 <p align="center"><a href="./README.md">English</a> · <strong>中文</strong></p>
 
+> **想一键装到 Claude Code、Cursor、Codex 等工具里：** 英文 skill 版 [Session Retro](https://www.agensi.io/skills/session-retro-find-wasted-ai-tokens) 已在 Agensi 免费上架。
+
 跟 AI 结对写了三小时，不知道时间花在哪了。说一句"复盘"，拿到一个有会话日志支撑的答案，而不是凭感觉。
 
 ```bash
